@@ -3,7 +3,7 @@
         <div class="col-6 offset-3">
             <h4>Agregar un nuevo Barbero</h4>
             
-            <form action="/admin/barberos/agregar" method="post" class="formulario">
+            <form action="/admin/barberos/agregar" method="post" class="formulario" enctype="multipart/form-data">
                 <div class="mb-3 row">
                     <input type="text" class="form-control" placeholder="Nombre" name="nombre">
                 </div>
@@ -21,7 +21,7 @@
                 </div>
 
                  <div class="mb-3 row">
-                    <input type="text" class="form-control" placeholder="Imagen" name="imagen">
+                    <label>Imagen: <input type="file" name="imagen" id="imagen"/></label>
                 </div>
 
                 <button type="submit" class="btn btn-primary">Guardar</button>
